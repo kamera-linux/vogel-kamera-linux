@@ -140,7 +140,7 @@ cp ansible/.env.example ansible/.env && nano ansible/.env
 | [**5 Vogelarten mit Aufnahme (120fps) \| Automatische ...**](https://www.youtube.com/watch?v=k3tS0oJX7YE) | 06.10.2025 | 3:24 | 87 | 8 | 5 |
 | [**🤖 KI-gesteuerte Vogelkamera \| Automatische Erkennu...**](https://www.youtube.com/watch?v=5WeZb_YVe0s) | 02.10.2025 | 5:51 | 136 | 7 | 1 |
 
-*Automatisch aktualisiert: 10.12.2026 07:01 Uhr (Winterzeit (MEZ))*
+*Automatisch aktualisiert: 11.12.2026 07:01 Uhr (Winterzeit (MEZ))*
 <!-- YOUTUBE_VIDEOS_END -->
 
 ## 🔩 Hardware-Stückliste
