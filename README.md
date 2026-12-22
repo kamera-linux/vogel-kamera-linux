@@ -88,7 +88,7 @@
 
 **🐦 Professionelles Vogel-Beobachtungssystem mit KI-gestützter Objekterkennung**
 
-`vogel-kamera-linux` ist ein **Open-Source-Projekt** zur ferngesteuerten Überwachung von Vogelhäusern mittels Raspberry Pi 5 Kamera. Das System kombiniert hochauflösende Video-/Audio-Aufnahmen mit **YOLO26n KI-Erkennung** für automatische Vogelerkennung und -aufzeichnung.
+`vogel-kamera-linux` ist ein **Open-Source-Projekt** zur ferngesteuerten Überwachung von Vogelhäusern mittels Raspberry Pi 5 Kamera. Das System kombiniert hochauflösende Video-/Audio-Aufnahmen mit **YOLOv8-KI-Erkennung auf dem Hailo-8** für automatische Vogelerkennung und -aufzeichnung.
 
 ### 🚀 Quickstart
 ```bash
@@ -106,7 +106,7 @@ cp ansible/.env.example ansible/.env && nano ansible/.env
 
 ## 📖 Überblick
 
-**vogel-kamera-linux** ist ein vollständiges Remote-Kamera-System für Naturbeobachtung, entwickelt für **Raspberry Pi 5** mit Python 3.13+. Das Projekt kombiniert moderne Kamera-Hardware (IMX708) mit spezialisierter KI-Objekterkennung (YOLO26n) für automatische Vogelerkennung.
+**vogel-kamera-linux** ist ein vollständiges Remote-Kamera-System für Naturbeobachtung, entwickelt für **Raspberry Pi 5** mit Python 3.13+. Das Projekt kombiniert moderne Kamera-Hardware (IMX708) mit KI-Objekterkennung (YOLOv8 auf dem Hailo-8) für automatische Vogelerkennung.
 
 **🎯 Hauptanwendung:** Ferngesteuerte Vogelhaus-Überwachung mit automatischer Aufnahme bei Vogel-Erkennung, inklusive HD-Video (bis 4K), Zeitlupe (120fps) und synchroner Audio-Aufzeichnung über USB-Mikrofon.
 
@@ -221,7 +221,7 @@ cp ansible/.env.example ansible/.env && nano ansible/.env
 
 - 🎥 **Hochauflösende Videoaufnahme** (bis zu 4K)
 - 🎵 **Synchrone Audioaufnahme** über USB-Mikrofon
-- 🤖 **KI-Objekterkennung** mit YOLO26n spezialisiert auf deutsche Vogelarten
+- 🤖 **KI-Objekterkennung** mit YOLOv8 auf dem Hailo-8: erkennt Vögel, auf Wunsch auch Menschen, Hunde und Katzen
 - 🎯 **Auto-Trigger System** mit automatischer Vogelerkennung *(Neu in v1.2.0)*
 - 📺 **Preview-Stream** (RTSP) für Live-Überwachung *(Neu in v1.2.0)*
 - 🌐 **Netzwerk-Diagnostics** für Performance-Analyse *(Neu in v1.2.0)*
@@ -355,19 +355,16 @@ nano ansible/.env          # PI_HOST, PI_USER, PI_SSH_KEY eintragen
 
 > 💡 **3D-Konstruktions-Dateien verfügbar!** Alle CAD-Dateien für den Nachbau finden Sie im [`3d-konstruktion/`](3d-konstruktion/) Verzeichnis
 
-## 🤖 KI-Objekterkennung mit YOLO26
+## 🤖 KI-Objekterkennung mit YOLOv8
 
-### Standard: YOLO26n Vogelarten-Erkennung
+### Standard: Vogelerkennung auf dem Hailo-8
 
 Die KI-Erkennung läuft **im Docker-Container auf dem Pi** — keine lokale Installation nötig. Aktivierung über die Web-GUI oder Ansible-Deployment.
 
-**YOLO26n Features:**
-- ✅ Spezialisiert auf deutsche Vogelarten
-- ✅ Hohe Genauigkeit (>90% für häufige Arten)
-- ✅ Optimiert für Raspberry Pi 5
-- ✅ Automatische Modellerstellung
-- ✅ Fokus nur auf Vogel-Klasse (COCO 14)
-- ⚡ Temporaler Filter für stabile Erkennungen
+**Eigenschaften:**
+- ✅ YOLOv8 auf der Hailo-8 NPU: 25 fps bei weniger als 5 % CPU-Last
+- ✅ Allgemeines Modell (COCO): erkennt Vögel, auf Wunsch auch Menschen, Hunde und Katzen
+- ℹ️ Vogelarten unterscheidet es nicht. Die Art bestimmen [vogel-video-analyzer](https://github.com/kamera-linux/vogel-video-analyzer) und eigene Modelle anhand der Aufnahmen (siehe unten)
 
 ### Erweitert: Eigene Vogelarten-Modelle trainieren
 Das System unterstützt das Training eigener AI-Modelle für spezifische Vogelarten:
