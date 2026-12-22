@@ -5,6 +5,8 @@
 > **このプロジェクトのドキュメントはドイツ語で管理されています。** このページは日本語の短い概要です。
 > 詳細は下記のリンクをブラウザの翻訳機能でご覧ください。
 
+> 🌐 **プロジェクトページ(画像あり、ドイツ語):** [kamera-linux.de/vogel-kamera-linux](https://kamera-linux.de/vogel-kamera-linux/)
+
 ## 概要
 
 **Raspberry Pi 5** と **AI HAT+ (Hailo-8)** を使った野鳥観察カメラです。NPU 上の YOLOv8 モデルが
