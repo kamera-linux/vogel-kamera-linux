@@ -5,6 +5,8 @@
 > **The project documentation is maintained in German.** This page is a short English
 > summary. For details, use the links below with your browser's translation feature.
 
+> 🌐 **Project page with screenshots (German):** [kamera-linux.de/vogel-kamera-linux](https://kamera-linux.de/vogel-kamera-linux/)
+
 ## What it is
 
 A bird-watching camera built on a **Raspberry Pi 5** with the **AI HAT+ (Hailo-8)**. A YOLOv8

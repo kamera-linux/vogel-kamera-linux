@@ -1,5 +1,7 @@
 # 🐦 Vogel-Kamera-Linux
 
+> 🌐 **Projektseite mit Bildern und Videos:** [kamera-linux.de/vogel-kamera-linux](https://kamera-linux.de/vogel-kamera-linux/)
+>
 > 🌐 **Other languages:** short summaries in [🇬🇧 English](docs/i18n/README.md) and [🇯🇵 日本語](docs/i18n/README.ja.md) – the full documentation is in German.
 
 ![Vogel-Kamera-Linux Modell 2026-01](assets/vogelhaus-kamera-solo-neu-3.png)
