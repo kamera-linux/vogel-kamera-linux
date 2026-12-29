@@ -6,6 +6,13 @@
 
 ![Vogel-Kamera-Linux Modell 2026-01](assets/vogelhaus-kamera-solo-neu-3.png)
 
+> [!TIP]
+> ### 🖨️ Vogelhaus zum Selberdrucken – Druckdaten jetzt online!
+> Die 3D-Druckdaten für das aktuelle Vogelhaus (Modell 2026-01, siehe Bild) gibt es auf MakerWorld:
+> **[Bird Feeder with AI](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)**
+>
+> [![Druckdaten auf MakerWorld](https://img.shields.io/badge/MakerWorld-Druckdaten_herunterladen-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)
+
 ## Release v2.6.0 — Strom- & WLAN-Monitoring 🔌
 
 - **Version:** v2.6.0 (16. November 2026)
@@ -346,14 +353,16 @@ nano ansible/.env          # PI_HOST, PI_USER, PI_SSH_KEY eintragen
 
 ![Vogelhaus Modell 2026-01](assets/vogelhaus-kamera-solo-neu-4.png)  
 
-*Neue Version vom Vogelhaus mit Kamera*
+*Aktuelles Vogelhaus mit Kamera – [Druckdaten auf MakerWorld](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)*
 
 **Live-Aufnahmen & Community:**
 ![YouTube Kanal Impression](assets/Kohlmeise.png) 
 
 *Echte Vogelbeobachtungen auf YouTube*
 
-> 💡 **3D-Konstruktions-Dateien verfügbar!** Alle CAD-Dateien für den Nachbau finden Sie im [`3d-konstruktion/`](3d-konstruktion/) Verzeichnis
+> 🖨️ **Zum Nachbauen:**
+> - **Aktuelles Modell 2026-01:** Druckdaten auf MakerWorld – [Bird Feeder with AI](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)
+> - **Vorgängermodell 2025:** CAD-Dateien (STEP) im Verzeichnis [`3d-konstruktion/`](3d-konstruktion/)
 
 ## 🤖 KI-Objekterkennung mit YOLOv8
 
@@ -507,7 +516,7 @@ vogel-kamera-linux/
 │   └── git_automation.py
 │
 ├── wiki-sync/                        # 📚 GitHub-Wiki Synchronisation
-├── 3d-konstruktion/                  # 🔧 CAD-Dateien für Vogelhaus-Baupläne
+├── 3d-konstruktion/                  # 🔧 CAD-Dateien (STEP) Vorgängermodell 2025
 ├── legacy/                           # 📦 Archiviert (< v2.2, SSH-basierter Client)
 ├── veranstaltungen/                  # 🎤 Event-Management
 │
