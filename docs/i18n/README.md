@@ -7,6 +7,9 @@
 
 > 🌐 **Project page with screenshots (German):** [kamera-linux.de/vogel-kamera-linux](https://kamera-linux.de/vogel-kamera-linux/)
 
+> 🖨️ **Print the bird feeder yourself:** the 3D print files for the current model are on MakerWorld –
+> **[Bird Feeder with AI](https://makerworld.com/en/models/3958284-bird-feeder-with-ai#profileId-4612910)**
+
 ## What it is
 
 A bird-watching camera built on a **Raspberry Pi 5** with the **AI HAT+ (Hailo-8)**. A YOLOv8

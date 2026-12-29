@@ -4,10 +4,19 @@ Konstruktionsunterlagen für 3D-gedruckte Komponenten der Vogel-Kamera-Hardware.
 
 ## 📁 Versionsübersicht
 
-### 🗓️ Version 2025-09-27 (Aktuell)
+### 🖨️ Modell 2026-01 (Aktuell) – auf MakerWorld
+- **Druckdaten:** [Bird Feeder with AI](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)
+- **Status:** Aktuelles Vogelhaus
+- **Lizenz:** siehe Angabe auf MakerWorld
+
+[![Druckdaten auf MakerWorld](https://img.shields.io/badge/MakerWorld-Druckdaten_herunterladen-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/de/models/3958284-bird-feeder-with-ai#profileId-4612910)
+
+![Vogelhaus Modell 2026-01](../assets/vogelhaus-kamera-solo-neu-3.png)
+
+### 🗓️ Version 2025-09-27 (Vorgängermodell)
 - **Verzeichnis:** `2025-09-27/`
 - **Dateiformat:** STP-Dateien (STEP-Format)
-- **Status:** Aktuelle Konstruktionsversion
+- **Status:** Vorgängermodell, bleibt verfügbar
 - **Beschreibung:** Initiale 3D-Konstruktionsdateien für Kamera-Hardware
 
 ## 📐 Dateistruktur
@@ -76,7 +85,7 @@ Die 3D-Konstruktionsdateien enthalten:
 
 ## 📖 Lizenz
 
-Die 3D-Konstruktionsdateien stehen unter der gleichen MIT-Lizenz wie das Hauptprojekt.
+Die 3D-Konstruktionsdateien in diesem Verzeichnis stehen unter der gleichen MIT-Lizenz wie das Hauptprojekt.
 Siehe [LICENSE](../LICENSE) für Details.
 
 ## 🤝 Beitrag leisten

@@ -7,6 +7,9 @@
 
 > 🌐 **プロジェクトページ(画像あり、ドイツ語):** [kamera-linux.de/vogel-kamera-linux](https://kamera-linux.de/vogel-kamera-linux/)
 
+> 🖨️ **バードフィーダーを自分で印刷:** 現行モデルの 3D プリント用データを MakerWorld で公開しています –
+> **[Bird Feeder with AI](https://makerworld.com/en/models/3958284-bird-feeder-with-ai#profileId-4612910)**
+
 ## 概要
 
 **Raspberry Pi 5** と **AI HAT+ (Hailo-8)** を使った野鳥観察カメラです。NPU 上の YOLOv8 モデルが
